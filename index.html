@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección 11 - Morando en la Tierra | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f7f9; padding: 20px; position: relative; }
+    h1 { text-align: center; color: #2c3e50; }
+    .versiculo { background-color: #fff; border-left: 5px solid #34495e; padding: 15px; margin-bottom: 20px; font-style: italic; }
+    .boton, .sub-boton, .volver {
+      display: flex; align-items: center; gap: 10px; width: 100%; padding: 15px;
+      margin: 10px 0; font-size: 16px; background-color: #3498db;
+      color: white; border: none; border-radius: 8px; cursor: pointer;
+      text-align: left;
+    }
+    .sub-boton { background-color: #27ae60; }
+    .volver { background-color: #7f8c8d; }
+    .boton:hover, .sub-boton:hover, .volver:hover { opacity: 0.9; }
+    .contenido, .sub-contenido {
+      display: none; padding: 15px; background-color: #ffffff;
+      border: 2px solid #2980b9; border-radius: 8px; margin-bottom: 20px;
+    }
+    .color-dot { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+    .dot-yellow { background-color: yellow; }
+    .dot-blue { background-color: navy; }
+    .dot-green { background-color: green; }
+    .dot-red { background-color: red; }
+    ul { margin-top: 10px; }
+    .marca { position: fixed; bottom: 10px; right: 20px; color: #888; font-weight: bold; }
+    .ejemplo { color: #555; font-style: italic; margin-top: 8px; }
+    .desarrollo { margin-top: 6px; color: #333; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Lección 11: Morando en la Tierra - Guía Interactiva MEAC</h1>
+  <div class="versiculo">
+    “La respuesta amable calma la ira, pero la agresiva provoca el enojo”<br>
+    <strong>Proverbios 15:1 (NVI)</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> ¿Cómo reaccionas cuando malinterpretan tus acciones? ¿Alguna vez has sido juzgado injustamente?</p>
+    <p class="ejemplo">Ejemplo 1: "Una vez ayudé en silencio y pensaron que quería figurar, pero lo hice por amor."
+    <p class="ejemplo">Ejemplo 2: "Me acusaron de algo que no hice y aprendí a responder con calma."
+  </div>
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Actividad:</strong> Todos en el grupo comparten una situación en que fueron malinterpretados y cómo la resolvieron o podrían haberla resuelto mejor.</p>
+    <p class="ejemplo">Ejemplo 1: "Fui juzgado por llegar tarde sin saber que había ayudado a alguien en el camino."
+    <p class="ejemplo">Ejemplo 2: "Me criticaron por hablar fuerte, pero era por entusiasmo, no por enojo."
+  </div>
+
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Josué 22<br>
+      <span class="desarrollo">Un conflicto potencial por la construcción de un altar se resuelve con diálogo y comprensión.</span><br>
+      Efesios 6:7<br>
+      <span class="desarrollo">Servir con buena voluntad como para el Señor y no para los hombres.</span><br>
+      Juan 7:24<br>
+      <span class="desarrollo">Jesús enseña a no juzgar por apariencias, sino con juicio justo.</span><br>
+      Proverbios 15:1<br>
+      <span class="desarrollo">La respuesta suave evita conflictos, mientras que la agresiva los enciende.</span>
+    </p>
+  </div>
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿Por qué debemos tener cuidado al sacar conclusiones apresuradas?</li>
+      <p class="ejemplo">Ejemplo 1: "Podemos malinterpretar buenas intenciones y dañar relaciones."
+      <p class="ejemplo">Ejemplo 2: "Evita conflictos innecesarios y mantiene la unidad."
+      <li>¿Cómo se evidenció la unidad en la respuesta de las tribus del oeste?</li>
+      <p class="ejemplo">Ejemplo 1: "Se alegraron por la verdad en lugar de mantener el orgullo."
+      <p class="ejemplo">Ejemplo 2: "Buscaron restaurar la paz antes que la confrontación."
+    </ul>
+  </div>
+
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Cuándo fue la última vez que alguien te juzgó erróneamente y cómo respondiste?</p>
+    <p class="ejemplo">Ejemplo 1: "Decidí responder con oración y no con enojo."
+    <p class="ejemplo">Ejemplo 2: "Pedí una reunión para aclarar en paz lo sucedido."
+  </div>
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración:</strong> El maestro invita a que todos oren por unidad, empatía y justicia en el trato unos con otros.</p>
+  </div>
+
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Esta semana, cada miembro del grupo buscará responder con amabilidad ante al menos una situación injusta.</p>
+    <p class="ejemplo">Ejemplo 1: "Me esforzaré en escuchar antes de reaccionar."
+    <p class="ejemplo">Ejemplo 2: "Responderé con calma en redes sociales o al hablar con alguien que me critique."
+  </div>
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad:</strong> Todos juntos redactan en voz alta un compromiso de unidad y empatía y lo repiten al final como oración final.</p>
+    <p class="ejemplo">Ejemplo 1: "Hoy elijo la paz antes que el juicio."
+    <p class="ejemplo">Ejemplo 2: "Serviré al Señor con buena voluntad junto a mis hermanos."
+  </div>
+
+  <div class="marca">Educa144k</div>
+  <script>
+    function mostrarSeccion(id) {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'none';
+      document.getElementById(id).style.display = 'block';
+    }
+    function mostrarDetalle(id) {
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+    function volverInicio() {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'block';
+    }
+    function ocultarTodo() {
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display = 'none');
+    }
+  </script>
+</body>
+</html>
